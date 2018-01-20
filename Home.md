@@ -8,12 +8,12 @@ Day1 stop watch
 with parcel-bundler, bootstrap the react environment is very easy.
 this is the instruction:
 
--> npm i -g parcel-bundle
+`-> npm i -g parcel-bundle`
 
-mkdir the app dir
--> npm init -y
--> npm i react react-dom
--> npm i --save-dev babel-preset-env babel-preset-react
+`mkdir the app dir`
+`-> npm init -y`
+`-> npm i react react-dom`
+`-> npm i --save-dev babel-preset-env babel-preset-react`
 
 modify the package.json, add the 'parcel index.html' to the scripts section
 
